@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#b9895f">
-  <title>تقييم الخدمة | شاي ومقشوش - فرع المصيف</title>
+  <title>تقييم الخدمة | شاي ومقشوش - فرع البوادي</title>
   <style>
     :root{
       --brand:#b9895f;
@@ -78,13 +78,13 @@
   <main class="wrap">
 
     <section class="card" id="questionPage">
-      <img class="brand-image" src="logo.png" alt="شاي ومقشوش فرع المصيف">
+      <img class="brand-image" src="logo.png" alt="شاي ومقشوش فرع البوادي">
       <h1>هل أنت راضٍ عن الخدمة المقدمة؟</h1>
       <div class="buttons">
         <button class="yes" >نعم</button>
         <button class="no" >لا</button>
       </div>
-      <div class="note">شاي ومقشوش — فرع المصيف</div>
+      <div class="note">شاي ومقشوش — فرع البوادي</div>
     </section>
 
     <section class="card hidden" id="yesPage">
@@ -92,7 +92,7 @@
       <h1>شكراً لك</h1>
       <p>يسعدنا تقييمك على جوجل</p>
       <a class="btn google"
-         href="https://maps.app.goo.gl/vSDWivfKxKAuhVMr7?g_st=ic"
+         href="https://maps.app.goo.gl/2ygYb2m32DTjfKAL7?g_st=ic"
          target="_blank" rel="noopener noreferrer">قيّمنا</a>
       <button class="back" onclick="showPage('questionPage')">رجوع</button>
     </section>
@@ -102,7 +102,7 @@
       <h1>يؤسفنا سماع ذلك</h1>
       <p>نرجو التواصل معنا</p>
       <a class="btn whatsapp"
-         href="https://wa.me/966545554873?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%84%D8%AF%D9%8A%20%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A9%20%D9%81%D9%8A%20%D9%81%D8%B1%D8%B9%20%D8%A7%D9%84%D9%85%D8%B5%D9%8A%D9%81"
+         href="https://wa.me/966545554873?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%84%D8%AF%D9%8A%20%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A9%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A9%20%D9%81%D9%8A%20%D9%81%D8%B1%D8%B9%20%D8%A7%D9%84%D8%A8%D9%88%D8%A7%D8%AF%D9%8A" 
          target="_blank" rel="noopener noreferrer">تواصل معنا</a>
       <button class="back" onclick="showPage('questionPage')">رجوع</button>
     </section>
@@ -116,7 +116,7 @@
       window.scrollTo({top:0,behavior:'smooth'});
     }
   
-    const WEB_APP_URL="https://script.google.com/macros/s/AKfycbxug9-51CMixsMCq0vCshBmwLkiosVD5x3wCdEa4NWekLBOSxg5HqsKJYEsER8FKc3fKQ/exec";
+    const WEB_APP_URL="https://script.google.com/macros/s/AKfycbzXtCjbgYcQCu3-Pw3PTrag3-ejVamyIIbDX8Wc_VzTIKZ0rSH_mCzOSybW38ck1wf8/exec ";
     async function sendRating(rating){
       try{
         await fetch(WEB_APP_URL,{
